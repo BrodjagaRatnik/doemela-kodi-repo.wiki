@@ -12,4 +12,4 @@ The shortcut will **not work** immediately after installation. You must:
 1. Go to **Add-ons > Program add-ons**.
 2. Click on **Clock Overlay** to run it manually once.
 3. This "First Run" triggers the script to install the custom keymap file to your Kodi profile.
-4. **Restart Kodi** (see Troubleshooting) to activate the keymap.
+4. **Restart Kodi** (see [[Troubleshooting]]) to activate the keymap.
