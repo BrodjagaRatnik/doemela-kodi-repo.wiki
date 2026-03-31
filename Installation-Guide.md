@@ -11,7 +11,7 @@ Kodi 21 (Omega) requires you to allow third-party add-ons before installing from
 5. Click **Yes** on the warning popup.
 
 ### 2. Download & Install the Repository
-1. Download the latest installer: [repository.doemela-2.0.2.zip](https://github.com/BrodjagaRatnik/doemela-kodi-repo/tree/main/zips/repository.doemela).
+1. Download the latest installer: [repository.doemela-x.x.x.zip](https://github.com/BrodjagaRatnik/doemela-kodi-repo/tree/main/zips/repository.doemela).
 2. In Kodi, go to **Add-ons > Install from zip file**.
 3. Locate and select the downloaded file.
 
