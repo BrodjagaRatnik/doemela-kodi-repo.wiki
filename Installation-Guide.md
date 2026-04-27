@@ -1,6 +1,6 @@
 # 🛠 How to Install the Doemela Repository
 
-To get the Clock Overlay and future updates, follow these steps to set up the repository.
+To get the Clock Overlay, WireGuard Manager for NordVPN and future updates, follow these steps to set up the repository.
 
 ### 1. Enable Unknown Sources
 Kodi 21 (Omega) requires you to allow third-party add-ons before installing from a ZIP file:
@@ -20,3 +20,11 @@ Kodi 21 (Omega) requires you to allow third-party add-ons before installing from
 2. Select **Doemela Repository**.
 3. Navigate to **Program add-ons > Clock Overlay**.
 4. Click **Install**.
+
+### 4. Install WireGuard Manager
+1. While still in the Add-on Browser, select **Install from repository**.
+2. Choose the **Doemela Repo**.
+3. Navigate to **Services** > **WireGuard Manager for NordVPN**.
+4. Select **Install**.
+5. Once the installation is complete, the **Setup Wizard** will launch automatically to guide you through the initial configuration and token import.
+> **Tip:** Installing via the Repository is the recommended method. It ensures you receive **automatic updates** for bug fixes and new Raspberry Pi 5 performance optimizations as soon as they are released.
