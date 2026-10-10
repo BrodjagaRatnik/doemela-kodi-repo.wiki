@@ -17,7 +17,7 @@ it provides a rock-solid experience that runs flawlessly on everything from lega
 ## WireGuard VPN Manager (Linux Desktop)
 🔗 [**WireGuard VPN Manager** (Linux Desktop) wiki](https://github.com/BrodjagaRatnik/service.wireguard.manager.linux/wiki)
 A lightweight, high-performance Kodi service addon for standalone Linux distributions
-(Debian, Raspberry Pi OS, Mint, Ubuntu, and LMDE). Built entirely in pure Python with 
+(Debian, Raspberry Pi OS, Mint, Ubuntu, LMDE, ...). Built entirely in pure Python with 
 a memory-isolated, lazy-loaded architecture, this tool manages WireGuard connections 
 natively via NetworkManager (`nmcli`). It features a zero-leak, post-connect firewall 
 killswitch with automatic local subnet routing to guarantee complete data privacy 
@@ -28,6 +28,7 @@ Includes an automated desktop emergency recovery tool to instantly
 purge stuck kernel routing states.
 > [!NOTE]
 > ### ⚠️ — DISTRO TESTERS WANTED!
-> The NetworkManager (`nmcli`) core loop is fully validated on Debian and Mint systems. 
-We are actively **seeking testers for other Linux distributions** (Fedora, Arch, openSUSE, 
-Gentoo) to ensure compatibility with varying kernel routing structures and firewall frameworks.
+> The NetworkManager (`nmcli`) core loop is fully validated on Raspberry Pi OS, Debian,
+Ubuntu Desktop, LMDE, EndeavourOS ARM, Fedora 44 (KDE) and Mint systems. 
+We are actively **seeking testers for other Linux distributions** to ensure 
+compatibility with varying kernel routing structures and firewall frameworks.
